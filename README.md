@@ -1,2 +1,27 @@
-# skill-configuration-file-translator-that-conve-6917g4910
-Generate a structured implementation brief for: A configuration file translator that converts between common config formats: JSO
+# configuration-file-translator-that-conve-6917g4910
+
+Quickstart:
+
+```bash
+./scripts/run.sh --mode brief
+```
+
+Expected output starts with:
+
+```text
+## Idea Summary
+```
+
+Failure example:
+
+```bash
+./scripts/run.sh --mode invalid
+```
+
+Expected error:
+
+```text
+Invalid mode: invalid
+```
+
+See `tests/cases.md` and `examples/quickstart.md`.
